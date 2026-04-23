@@ -1,0 +1,95 @@
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #050505; /* Preto profundo */
+    color: #00ff9f; /* Verde neon para textos gerais */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza horizontalmente */
+    justify-content: center; /* Centraliza verticalmente */
+    min-height: 100vh;
+    margin: 0;
+}
+
+input {
+    display: block;
+    margin: 15px 0;
+    padding: 12px;
+    background-color: #1a1a1a;
+    border: 2px solid #ff00ff; /* Rosa brilhante */
+    color: #00ff9f; /* Escrita em verde neon */
+    border-radius: 5px;
+    outline: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    
+    /* Efeito de brilho neon */
+    box-shadow: 0 0 10px #ff00ff, inset 0 0 5px #ff00ff;
+    transition: 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 20px #00ff9f, inset 0 0 10px #00ff9f;
+    border-color: #00ff9f;
+}
+
+/* Estilizando o placeholder para combinar */
+input::placeholder {
+    color: rgba(255, 0, 255, 0.5);
+}
+
+button {
+    display: block;
+    cursor: pointer;
+    padding: 12px 30px;
+    margin-top: 20px;
+    background-color: transparent;
+    
+    /* Azul Neon */
+    color: #00f3ff; 
+    border: 2px solid #00f3ff;
+    
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-radius: 5px;
+    
+    /* Efeito de brilho azul */
+    box-shadow: 0 0 15px #00f3ff, inset 0 0 5px #00f3ff;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #00f3ff;
+}
+
+button:hover {
+    /* Inverte as cores no hover */
+    background-color: #00f3ff;
+    color: #050505;
+    box-shadow: 0 0 30px #00f3ff;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+h1 {
+    color: #00ff9f; /* Verde neon */
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-bottom: 30px;
+    
+    /* Efeito de brilho no texto */
+    text-shadow: 
+        0 0 5px #00ff9f,
+        0 0 10px #00ff9f,
+        0 0 20px #00ff9f;
+    
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Ajuste opcional para o formulário não ficar "colado" */
+#form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
